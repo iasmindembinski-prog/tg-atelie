@@ -234,8 +234,7 @@ $("#abrir").onclick = () => {
 $("#a11").onclick = (e) => {
   const a = e.target.dataset.a;
   if (!a) return;
-  if (a == "hc") document.body.classList.toggle("hc");
-  else if (a == "+" || a == "-") {
+  if (a == "+" || a == "-") {
     fs = Math.min(140, Math.max(90, fs + (a == "+" ? 10 : -10)));
     document.documentElement.style.fontSize = fs + "%";
   } else {
@@ -263,7 +262,7 @@ fill(
     ["preto", "Porongo preto"],
   ],
   (b) =>
-    `<figure class="card !bg-[#F6EFEA] text-center"><img src="${X[b[0]]}" alt="${b[1]}" class="rounded-xl"><figcaption class="mt-2 font-semibold">${b[1]}</figcaption></figure>`,
+    `<figure class="card base text-center"><img src="${X[b[0]]}" alt="${b[1]}" class="rounded-xl"><figcaption class="mt-2 font-semibold">${b[1]}</figcaption></figure>`,
 );
 function thumbs() {
   const i = [...all("#filtros button")].findIndex((b) => b.getAttribute("aria-pressed") == "true"),
@@ -328,7 +327,7 @@ all("main section").forEach((e, i) => {
 const P = all("#etapas li");
 P[1].insertAdjacentHTML(
   "beforeend",
-  '<button type="button" class="btn mt-5 bg-white text-[#5A3A36]">Ver materiais</button>',
+  '<button type="button" class="btn mt-5">Ver materiais</button>',
 );
 P[1].querySelector("button").onclick = () => $("#mat").showModal();
 $("#mat").onclick = (e) => {

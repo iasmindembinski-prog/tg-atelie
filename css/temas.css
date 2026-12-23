@@ -1,0 +1,20 @@
+/* Todas as cores do site. Para ajustar um tema, mexa apenas aqui. */
+:root,[data-theme="light"]{color-scheme:light;
+--background:#F6EFEA;--surface:#FFFFFF;--surface-secondary:#F1DFDC;--text:#5A3A36;--heading:#5A3A36;
+--primary:#8D4F58;--on-primary:#FFFFFF;--soft:#E8B8BC;--on-soft:#2B1A18;--decoration:#C98287;--accent-text:#8D4F58;
+--gold:#C9A24B;--control-border:#8A6A1F;--border:#E8B8BC;--badge:#FDF0D2;--on-badge:#5A3A36;--focus-ring:#5A3A36;
+--em:#AD636A;--outline:#5A3A36;--band-cafe:#5A3A36;--on-band:#F6EFEA;--band-em:#E8B8BC;--band-rose:#E8B8BC;--on-rose:#2B1A18;--rose-em:#C9A24B;
+--col-bg:#F6EFEA;--cup:#C98287;--on-cup:#2B1A18;--cup-on:#5A3A36;--on-cup-on:#F6EFEA;--pressed:#5A3A36;--on-pressed:#FFFFFF}
+[data-theme="high-contrast"]{color-scheme:dark;
+--background:#0E0B0A;--surface:#1B1513;--surface-secondary:#1B1513;--text:#FFFFFF;--heading:#FFFFFF;
+--primary:#F5CE73;--on-primary:#0E0B0A;--soft:#E8B8BC;--on-soft:#0E0B0A;--decoration:#F5CE73;--accent-text:#F5CE73;
+--gold:#F5CE73;--control-border:#F5CE73;--border:#F5CE73;--badge:#E8B8BC;--on-badge:#0E0B0A;--focus-ring:#F5CE73;
+--em:#F5CE73;--outline:transparent;--band-cafe:#0E0B0A;--on-band:#FFFFFF;--band-em:#E8B8BC;--band-rose:#0E0B0A;--on-rose:#FFFFFF;--rose-em:#F5CE73;
+--col-bg:#1B1513;--cup:#E8B8BC;--on-cup:#0E0B0A;--cup-on:#F5CE73;--on-cup-on:#0E0B0A;--pressed:#FFFFFF;--on-pressed:#0E0B0A}
+[data-theme="dark"]{color-scheme:dark;
+--background:#171211;--surface:#261C1A;--surface-secondary:#261C1A;--text:#D9C7C2;--heading:#F6EFEA;
+--primary:#E8B8BC;--on-primary:#2B1A18;--soft:#E8B8BC;--on-soft:#2B1A18;--decoration:#C98287;--accent-text:#E8B8BC;
+--gold:#D8B779;--control-border:#9A7B72;--border:#5A3A36;--badge:#5A3A36;--on-badge:#F6EFEA;--focus-ring:#D8B779;
+--em:#E8B8BC;--outline:#5A3A36;--band-cafe:#2F201E;--on-band:#F6EFEA;--band-em:#E8B8BC;--band-rose:#3A2528;--on-rose:#F6EFEA;--rose-em:#D8B779;
+--col-bg:#261C1A;--cup:#E8B8BC;--on-cup:#2B1A18;--cup-on:#5A3A36;--on-cup-on:#F6EFEA;--pressed:#5A3A36;--on-pressed:#F6EFEA}
+html{background:var(--background);color:var(--text)}
